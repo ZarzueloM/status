@@ -13,7 +13,7 @@
     "time": 1149,
     "timeDay": 349,
     "timeWeek": 640,
-    "timeMonth": 807,
+    "timeMonth": 800,
     "timeYear": 1125,
     "dailyMinutesDown": {
       "2026-01-12": 17,
@@ -59,7 +59,7 @@
     "time": 1293,
     "timeDay": 980,
     "timeWeek": 1148,
-    "timeMonth": 1202,
+    "timeMonth": 1204,
     "timeYear": 1245,
     "dailyMinutesDown": {
       "2026-04-13": 23,
@@ -76,17 +76,17 @@
     "url": "https://sdf.tandemdigital.net",
     "icon": "https://sdf.tandemdigital.net/assets/favicon.ico",
     "slug": "validfarma",
-    "status": "down",
-    "uptime": "90.22%",
-    "uptimeDay": "78.77%",
-    "uptimeWeek": "89.52%",
-    "uptimeMonth": "91.81%",
-    "uptimeYear": "91.81%",
-    "time": 888,
-    "timeDay": 557,
-    "timeWeek": 705,
-    "timeMonth": 723,
-    "timeYear": 723,
+    "status": "up",
+    "uptime": "89.18%",
+    "uptimeDay": "58.18%",
+    "uptimeWeek": "89.23%",
+    "uptimeMonth": "90.75%",
+    "uptimeYear": "90.75%",
+    "time": 887,
+    "timeDay": 634,
+    "timeWeek": 704,
+    "timeMonth": 726,
+    "timeYear": 726,
     "dailyMinutesDown": {
       "2026-12-16": 446,
       "2026-12-17": 35,
@@ -98,7 +98,7 @@
       "2026-12-24": 175,
       "2026-12-23": 79,
       "2026-12-26": 207,
-      "2026-12-27": 98
+      "2026-12-27": 395
     }
   }
 ]
